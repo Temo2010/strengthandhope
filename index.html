@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stories of Strength and Hope</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(3).jpeg?v=1728922290807" type="image/x-icon" />
+
+    <style>
+      /* General Styles */
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background-color: #f0f5f9;
+        overflow-x: hidden;
+        color: #333;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Dancing Script", cursive;
+      }
+      
+      /* Characteristics Section */
+.characteristics-section {
+  background-color: #f0f5f9;
+  padding: 80px 20px;
+  text-align: center;
+}
+      
+      /* Gallery Section */
+.gallery-section {
+  background-color: #e7f2f8;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.gallery-section h2 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+  color: #0a9396;
+  margin-bottom: 40px;
+}
+
+.carousel-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.carousel {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.carousel h3 {
+  font-size: 1.8rem;
+  color: #005f73;
+  margin-bottom: 10px;
+}
+
+.carousel-track-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+  min-width: 300px;
+  margin: 0 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Carousel Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.left-btn {
+  left: 10px;
+}
+
+.right-btn {
+  right: 10px;
+}
+
+.carousel-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .carousel-slide {
+    min-width: 80%;
+  }
+}
+
+
+.characteristics-section h2 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+  color: #0a9396;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.characteristics-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.characteristics-content p {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 10px;
+  padding: 0 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .characteristics-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .characteristics-content p {
+    font-size: 1.2rem;
+  }
+}
+
+
+      /* Animation Styles */
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .fade-in {
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      .hero-section,
+      .grid-container,
+      .quote-section {
+        opacity: 0;
+        animation: fadeIn 1s ease-in-out forwards;
+      }
+
+      .hero-section {
+        animation-delay: 0.2s;
+      }
+
+      .grid-container {
+        animation-delay: 0.6s;
+      }
+
+      .quote-section {
+        animation-delay: 1s;
+      }
+
+      /* Hero Section */
+      .hero-section {
+        background-image: linear-gradient(
+            to bottom right,
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.7)
+          ),
+          url("hero-background.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fefefe;
+        text-align: center;
+        position: relative;
+      }
+      
+      .hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fefefe;
+    text-align: center;
+    overflow: hidden; /* This helps to hide any overflow from the video */
+}
+
+.hero-section video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Makes sure the video covers the area */
+    z-index: -1; /* Places the video behind other content */
+}
+
+
+      .hero-section .header-content h1 {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+      }
+
+      .hero-section p {
+        font-size: 1.5rem;
+      }
+
+      /* Stories Section */
+      #stories {
+        padding: 80px 20px;
+        background-color: #e7f2f8;
+        text-align: center;
+      }
+
+      #stories h2 {
+        font-size: 3rem;
+        margin-bottom: 40px;
+        color: #005f73;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .grid-item {
+        background-color: #ffffff;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+      }
+
+      .grid-item:hover {
+        transform: scale(1.08);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+      }
+
+      .grid-item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .story-content {
+        padding: 25px;
+      }
+
+      .story-content h3 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+        color: #0a9396;
+      }
+
+      .story-content p {
+        color: #555;
+        line-height: 1.6;
+      }
+
+      /* Quote Section */
+      .quote-section {
+        padding: 60px 20px;
+        background-color: #0a9396;
+        color: #fefefe;
+        text-align: center;
+      }
+
+      .quote-section p {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        line-height: 1.6;
+      }
+
+      .quote-section span {
+        font-style: italic;
+        font-weight: 300;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #005f73;
+        color: #f1f1f1;
+        text-align: center;
+        padding: 25px;
+      }
+
+      footer p {
+        margin: 0;
+        font-size: 0.9rem;
+      }
+      
+     
+
+      /* Button Styles */
+      .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #ffb703;
+        color: white;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s;
+      }
+
+      .btn:hover {
+        background-color: #fb8500;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .hero-section h1 {
+          font-size: 3rem;
+        }
+
+        .hero-section p {
+          font-size: 1.2rem;
+        }
+
+        #stories h2 {
+          font-size: 2.5rem;
+        }
+
+        .grid-container {
+          grid-template-columns: 1fr;
+        }
+        
+        
+        .grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.grid-item {
+  cursor: pointer;
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+        
+        .characteristics-section {
+    font-family: Arial, sans-serif; /* Change to your preferred font */
+    font-weight: normal;            /* Ensure the font weight is normal */
+    font-size: 16px;               /* Set a base font size */
+    color: #333;                   /* Set text color */
+}
+
+.characteristics-section h2,
+.characteristics-section h1,
+.characteristics-section h4 {
+    font-weight: normal;           /* Ensure headers have normal weight */
+    margin-top: 20px;             /* Add margin for spacing */
+}
+
+.characteristics-content {
+    line-height: 1.5;             /* Increase line height for readability */
+}
+
+
+.grid-item:hover {
+  transform: scale(1.05);
+}
+
+.story-content h3 {
+  margin: 10px 0;
+}
+
+#story-detail {
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+
+.story-content .a{
+    background-color: #005f73;
+    border-radius: 40px;
+
+    
+}
+
+
+
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header Section -->
+   <header class="hero-section">
+    <video autoplay muted loop playsinline>
+        <source src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/6554123-hd_1920_1080_30fps.mp4?v=1730053578855" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="header-content">
+        <h1>Strength & Hope</h1>
+        <p>Real stories of resilience, courage, and triumph over adversity.</p>
+        <a href="about.html" class="btn">The Group</a>
+    </div>
+</header>
+
+    <!-- Stories Section -->
+<section id="stories">
+  <h2>Featured Stories</h2>
+  <div class="grid-container">
+    <!-- Stephen Hawking -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(7).jpeg?v=1728932071632" alt="Stephen Hawking" />
+      <div class="story-content">
+        <h3>Stephen Hawking</h3>
+        <p>
+          Diagnosed with ALS at 21 and given only a few years to live, Hawking defied expectations. He became one of the most brilliant theoretical physicists of our time, contributing groundbreaking theories about black holes and the universe.
+        </p>
+        <a href="HAWKINGS.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Nelson Mandela -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(6).jpeg?v=1728932148868" alt="Nelson Mandela" />
+      <div class="story-content">
+        <h3>Nelson Mandela</h3>
+        <p>
+          Mandela spent 27 years in prison for his fight against apartheid in South Africa. Despite the hardships, he emerged as a symbol of resilience and became the first black president of South Africa, leading the country to reconciliation and peace.
+        </p>
+        <a href="nelson.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Albert Einstein -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(8).jpeg?v=1728932289056" alt="Albert Einstein" />
+      <div class="story-content">
+        <h3>Albert Einstein</h3>
+        <p>
+          Einstein struggled in school and was rejected by several universities. Yet, he became one of the greatest physicists of all time, with his name now synonymous with genius.
+        </p>
+        <a href="albert.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Michael Jordan -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(9).jpeg?v=1728932424511" alt="Michael Jordan" />
+      <div class="story-content">
+        <h3>Michael Jordan</h3>
+        <p>
+          Jordan wasn’t always a star—he was once rejected from his high school basketball team. Through dedication and intrinsic motivation, he became one of the greatest basketball players of all time, proving that hard work beats talent.
+        </p>
+        <a href="MJ.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Bill Gates -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(7).jpeg?v=1728932515268" alt="Bill Gates" />
+      <div class="story-content">
+        <h3>Bill Gates</h3>
+        <p>
+          A Harvard dropout, Gates initially co-owned a failed business called Traf-O-Data. However, his passion for programming led him to create Microsoft, making him the youngest self-made billionaire at 31.
+        </p>
+        <a href="bl.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Thomas Edison -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/replica-Thomas-A-Edison-lightbulb-1925.webp?v=1728932712648" alt="Thomas Edison" />
+      <div class="story-content">
+        <h3>Thomas Edison</h3>
+        <p>
+          Edison, who faced setbacks like hearing loss and being labeled unteachable, failed thousands of times before inventing the light bulb. His perseverance led to over 1,000 patents that revolutionized modern technology.
+        </p>
+        <a href="TH.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Elon Musk -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/Anderson-Musk-PoliticalActivism.webp?v=1728932849135" alt="Elon Musk" />
+      <div class="story-content">
+        <h3>Elon Musk</h3>
+        <p>
+          Musk faced severe financial challenges during the 2008 crisis, almost losing Tesla and SpaceX. Despite failures, he turned Tesla into a leader in electric vehicles and SpaceX into a pioneer in private space exploration.
+        </p>
+        <a href="EM.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Bethany Hamilton -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/1_NGNLYNV_rQjNT_KP1oVPqQ.jpg?v=1728933156756" alt="Bethany Hamilton" />
+      <div class="story-content">
+        <h3>Bethany Hamilton</h3>
+        <p>
+          After losing her arm to a shark attack at 13, Hamilton returned to surfing a month later. She became a successful professional surfer, inspiring many with her resilience and determination.
+        </p>
+        <a href="BH.html" class="btn">View</a>
+      </div>
+    </div>
+
+    <!-- Steve Jobs -->
+    <div class="grid-item">
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(8).jpeg?v=1728933345636" alt="Steve Jobs" />
+      <div class="story-content">
+        <h3>Steve Jobs</h3>
+        <p>
+          Jobs dropped out of college and started Apple in his garage. Over time, Apple grew to become one of the leading tech companies in the world.
+        </p>
+        <a href="SJ.html" class="btn">View</a>
+      </div>
+    </div>
+  </div>
+</section>
+     <section class="characteristics-section">
+      <h2>Questions</h2>
+      <div class="characteristics-content">
+        <p>
+          <div class="container">
+        <h1>Survivor's Mindset: What It Takes to Thrive</h1>
+
+        <h2>1. How would you describe a survivor?</h2>
+        <p>A survivor is someone who endures hardship, trauma, or adversity and emerges stronger. They don’t just survive; they adapt and thrive, inspiring others through their perseverance and resilience.</p>
+        <p class="quote">Example: <span class="character-name">Nelson Mandela</span> – Spent 27 years in prison and still chose forgiveness, leading South Africa with hope and dignity.</p>
+
+        <h2>2. What is the mindset of a survivor?</h2>
+        <p>The mindset of a survivor is built on optimism, resilience, and emotional strength. Survivors focus on solutions, learn from setbacks, and adapt to the situation without losing hope. Their ability to persevere through challenges drives them toward personal growth and future success.</p>
+        <p class="quote">Example: <span class="character-name">Bethany Hamilton</span> – After losing an arm to a shark, she returned to surfing with determination, becoming an inspiration to millions.</p>
+
+        <h2>3. What are 10 characteristics of a survivor?</h2>
+        <ul>
+            <li><strong>1. Resilience:</strong> The ability to recover quickly from failures and setbacks.  
+                <span class="quote">Example: <span class="character-name">Thomas Edison</span> – Failed over 1,000 times before successfully inventing the lightbulb.</span>
+            </li>
+            <li><strong>2. Adaptability:</strong> Able to change their course of action when circumstances shift.  
+                <span class="quote">Example: <span class="character-name">Steve Jobs</span> – Revolutionized multiple industries with new technology.</span>
+            </li>
+            <li><strong>3. Optimism:</strong> Maintaining a positive attitude even in the darkest moments.  
+                <span class="quote">Example: <span class="character-name">Michael Jordan</span> – Never gave up, even after being cut from his high school basketball team.</span>
+            </li>
+            <li><strong>4. Self-discipline:</strong> Staying focused and consistent in their efforts.  
+                <span class="quote">Example: <span class="character-name">Bill Gates</span> – Worked tirelessly to build Microsoft from the ground up.</span>
+            </li>
+            <li><strong>5. Emotional Strength:</strong> Remaining calm and composed under pressure.  
+                <span class="quote">Example: <span class="character-name">Nelson Mandela</span> – Held his emotions in check for the greater good.</span>
+            </li>
+            <li><strong>6. Problem-solving skills:</strong> Finding solutions in difficult situations.  
+                <span class="quote">Example: <span class="character-name">Albert Einstein</span> – His theories reshaped modern science.</span>
+            </li>
+            <li><strong>7. Passion:</strong> A deep sense of purpose that fuels their efforts.  
+                <span class="quote">Example: <span class="character-name">Bethany Hamilton</span> – Never gave up on her love for surfing.</span>
+            </li>
+            <li><strong>8. Innovation:</strong> Thinking outside the box to create new paths.  
+                <span class="quote">Example: <span class="character-name">Elon Musk</span> – Pushing boundaries with space exploration and electric cars.</span>
+            </li>
+            <li><strong>9. Perseverance:</strong> Continuing even when the odds are against them.  
+                <span class="quote">Example: <span class="character-name">Thomas Edison</span> – Relentless in his pursuit of invention.</span>
+            </li>
+            <li><strong>10. Vision:</strong> Seeing beyond present challenges to future success.  
+                <span class="quote">Example: <span class="character-name">Steve Jobs</span> – Envisioned technology that changed the world.</span>
+            </li>
+        </ul>
+    </div>
+        </p>
+      </div>
+    </section>
+    
+  
+  
+  
+   <section class="characteristics-section">
+    <h2>Short Story</h2>
+    <div class="characteristics-content">
+        <div class="container">
+            <h1>A Me Experience</h1>
+            <p>
+                Growing up, I never imagined that diabetes would become a part of my life. The diagnosis hit me hard, but instead of letting it define me, I decided to redefine my future.
+            </p>
+            <p>
+                I was just 6 years old when I suddenly started feeling weird and unfocused. For some reason, my parents rushed me to a pharmacy, where the doctor suggested I might have diabetes. I still remember the fear in my parents' eyes as they took me to the hospital, crying. I had never seen them so vulnerable in my life.
+            </p>
+            <p>
+                Once we arrived, I was taken into a room, unaware that I would be staying there for three long days. A doctor greeted me, placing me on an elevated bed where I started taking injections—around 9 or more—along with a cannula. I can still hear the sound of my mother crying in the background.
+            </p>
+            <p>
+                After those three days, I was booked for a flight to Cairo to receive the medication and care I needed. We visited another doctor who was supposed to be a professional, but to our surprise, she wanted to admit me to another hospital without letting me see my father. I refused, and we left.
+            </p>
+            <p>
+                My parents decided to study and gather information about diabetes. During this time, my father told me something I will never forget: "You will be athletic, and you're not stopping sports no matter what."
+            </p>
+            <h4>My Athletic Journey</h4>
+            <p>
+                Years passed, and I completed my swimming training at Wadi Degla. Although my father was hesitant about me joining any championships, I participated in local races and consistently placed in the top three. Trust me when I say I was good!
+            </p>
+            <p>
+                I stopped training in swimming at 12 and transitioned to boxing, which has been an exhilarating journey. To this day, I engage in sparring sessions, winning most of them. Getting punched in the face and returning the favor is all part of the fun!
+            </p>
+            <p>
+                My message is clear: there is nothing that can stop you from achieving your dreams, no matter the obstacles you face. With determination and passion, anything is possible.
+            </p>
+        </div>
+    </div>
+</section>
+
+   
+ 
+  
+
+    <section class="quote-section">
+      <p>
+        "The difference between a successful person and others is not a lack of strength, not a lack of knowledge, but rather a lack in will.""
+      </p>
+      <span>— Vince Lombardi</span>
+    </section>
+      
+      
+
+    <!-- Footer -->
+    <footer>
+      <p>  Done : 14/10/2024.<br> Programmed by Motaem</p>
+    </footer>
+  </body>
+  <script>
+  const carousels = document.querySelectorAll('.carousel');
+
+carousels.forEach((carousel) => {
+  const track = carousel.querySelector('.carousel-track');
+  const slides = Array.from(track.children);
+  const leftButton = carousel.querySelector('.left-btn');
+  const rightButton = carousel.querySelector('.right-btn');
+
+  let currentIndex = 0;
+
+  function updateCarousel() {
+    const slideWidth = slides[0].getBoundingClientRect().width;
+    track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+  }
+
+  rightButton.addEventListener('click', () => {
+    if (currentIndex < slides.length - 1) {
+      currentIndex++;
+      updateCarousel();
+    }
+  });
+
+  leftButton.addEventListener('click', () => {
+    if (currentIndex > 0) {
+      currentIndex--;
+      updateCarousel();
+    }
+  });
+
+  window.addEventListener('resize', updateCarousel);
+});
+    
+    const stories = {
+  hawking: {
+    title: "Stephen Hawking",
+    content: `
+      <p>Stephen Hawking defied the odds of ALS, becoming one of the most renowned physicists. His work on black holes and the nature of the universe transformed our understanding of space and time.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(7).jpeg?v=1728932071632" alt="Stephen Hawking">
+    `,
+  },
+  mandela: {
+    title: "Nelson Mandela",
+    content: `
+      <p>After spending 27 years in prison, Nelson Mandela became South Africa’s first Black president and led the country toward reconciliation and peace.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(6).jpeg?v=1728932148868" alt="Nelson Mandela">
+    `,
+  },
+  curie: {
+    title: "Marie Curie",
+    content: `
+      <p>Marie Curie was the first woman to win a Nobel Prize in two different fields: Physics and Chemistry. She pioneered research on radioactivity.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(7).jpeg?v=1728932321123" alt="Marie Curie">
+    `,
+  },
+  gandhi: {
+    title: "Mahatma Gandhi",
+    content: `
+      <p>Mahatma Gandhi led India’s independence movement with non-violent resistance, inspiring future civil rights movements around the world.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(5).jpeg?v=1728932415236" alt="Mahatma Gandhi">
+    `,
+  },
+  tesla: {
+    title: "Nikola Tesla",
+    content: `
+      <p>Nikola Tesla’s inventions in electricity and wireless power shaped the modern world. His visionary ideas continue to influence science and engineering today.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(8).jpeg?v=1728932584123" alt="Nikola Tesla">
+    `,
+  },
+  mother_teresa: {
+    title: "Mother Teresa",
+    content: `
+      <p>Mother Teresa dedicated her life to helping the poor and sick. She founded the Missionaries of Charity, serving the most vulnerable worldwide.</p>
+      <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images.jpeg?v=1728932775135" alt="Mother Teresa">
+    `,
+  },
+};
+
+function openStory(storyId) {
+  const story = stories[storyId];
+  document.getElementById("story-content").innerHTML = `
+    <h2>${story.title}</h2>
+    ${story.content}
+  `;
+  document.getElementById("stories").style.display = "none";
+  document.getElementById("story-detail").style.display = "block";
+}
+
+function closeStory() {
+  document.getElementById("story-detail").style.display = "none";
+  document.getElementById("stories").style.display = "block";
+}
+
+</script>
+</html>

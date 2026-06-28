@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Hawking Biography</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* General Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #e6f2ff;
+      color: #333;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      overflow: hidden;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cover-container {
+      position: relative;
+      width: 100%;
+      height: 300px;
+    }
+
+    .cover-container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(15).jpeg?v=1729019929435') no-repeat center;
+      background-size: cover;
+      filter: blur(15px);
+      z-index: 1;
+    }
+
+    .image-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 70px auto;
+      z-index: 2;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #6dbaff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      text-align: center;
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #3498db;
+      margin: 10px 0 20px;
+    }
+
+    .biography {
+      padding: 30px;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .carousel-container {
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .carousel {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .carousel h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      color: #005f73;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .carousel-track-container {
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .carousel-slide {
+      min-width: 300px;
+      margin: 0 8px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background-color 0.3s;
+    }
+
+    .carousel-btn:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .left-btn {
+      left: 10px;
+    }
+
+    .right-btn {
+      right: 10px;
+    }
+
+    .back-button {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .back-button a {
+      font-family: 'Dancing Script', cursive;
+      text-decoration: none;
+      color: #2980b9;
+      
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+   
+    }
+
+    .back-button a:hover {
+      color: #ffb703;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-slide {
+        min-width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="cover-container">
+      <div class="image-container">
+        <img
+          src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(15).jpeg?v=1729020002739"
+          alt="Stephen Hawking"
+        />
+      </div>
+    </div>
+
+    <h1 class="name">Michael Jordan</h1>
+
+    <div class="biography">
+      <p>
+     <p>
+  <strong>Michael Jordan</strong> (1963–present) is widely regarded as one of the greatest basketball players of all time. He played 15 seasons in the NBA, primarily with the Chicago Bulls, winning six championships and earning five Most Valuable Player (MVP) Awards. Jordan was known for his scoring ability, athleticism, and competitive spirit, leading the league in scoring for ten seasons.
+</p>
+<p>
+  His influence extended beyond the basketball court; Jordan became a global icon, popularizing the sport and the Air Jordan sneaker brand. His impact on sports culture, marketing, and philanthropy has made him a significant figure in American history. After retiring from basketball, he became the principal owner and chairman of the Charlotte Hornets, further solidifying his legacy in the sport.
+</p>
+
+    </div>
+
+    <div class="carousel-container">
+      <div class="carousel">
+        <h3>Michael Jordans' Gallery</h3>
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(15).jpeg?v=1729019929435" alt="Tesla 1" /></li>
+          <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(14).jpeg?v=1729019929477" alt="Tesla 2" /></li>
+          <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(14).jpeg?v=1729019932624" alt="Tesla 2" /></li>
+          <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(15).jpeg?v=1729020002739" alt="Tesla 2" /></li>
+          </ul>
+        </div>
+        <button class="carousel-btn left-btn">◀</button>
+        <button class="carousel-btn right-btn">▶</button>
+      </div>
+    </div>
+
+    <div class="back-button">
+      <a href="index.html">Back</a>
+    </div>
+  </div>
+
+  <script>
+    const track = document.querySelector(".carousel-track");
+    const slides = Array.from(track.children);
+    const leftButton = document.querySelector(".left-btn");
+    const rightButton = document.querySelector(".right-btn");
+
+    let slideIndex = 0;
+
+    rightButton.addEventListener("click", () => {
+      slideIndex = (slideIndex + 1) % slides.length;
+      updateCarousel();
+    });
+
+    leftButton.addEventListener("click", () => {
+      slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+      updateCarousel();
+    });
+
+    function updateCarousel() {
+      const slideWidth = slides[0].getBoundingClientRect().width;
+      track.style.transform = `translateX(-${slideWidth * slideIndex}px)`;
+    }
+  </script>
+</body>
+</html>

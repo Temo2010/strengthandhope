@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Hawking Biography</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* General Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #e6f2ff;
+      color: #333;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      overflow: hidden;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cover-container {
+      position: relative;
+      width: 100%;
+      height: 300px;
+    }
+
+    .cover-container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/Bethany-Hamilton-GettyImages-1206501863--2000-f3d7855a58ff438aa4a0665574c4ab15.jpg?v=1729019519895') no-repeat center;
+      background-size: cover;
+      filter: blur(15px);
+      z-index: 1;
+    }
+
+    .image-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 70px auto;
+      z-index: 2;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #6dbaff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      text-align: center;
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #3498db;
+      margin: 10px 0 20px;
+    }
+
+    .biography {
+      padding: 30px;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .carousel-container {
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .carousel {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .carousel h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      color: #005f73;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .carousel-track-container {
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .carousel-slide {
+      min-width: 300px;
+      margin: 0 8px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background-color 0.3s;
+    }
+
+    .carousel-btn:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .left-btn {
+      left: 10px;
+    }
+
+    .right-btn {
+      right: 10px;
+    }
+
+    .back-button {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .back-button a {
+      font-family: 'Dancing Script', cursive;
+      text-decoration: none;
+      color: #2980b9;
+      
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+   
+    }
+
+    .back-button a:hover {
+      color: #ffb703;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-slide {
+        min-width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="cover-container">
+      <div class="image-container">
+        <img
+          src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/Sharkbanz_Bethany_Hamilton_BH_Shark_Deterrent_Ocean_Safety_Beach_Surf-02-768x512.jpg?v=1729019425621"
+          alt="Stephen Hawking"
+        />
+      </div>
+    </div>
+
+    <h1 class="name">Bethany Hamilton</h1>
+
+    <div class="biography">
+      <p>
+     
+
+
+<strong>Bethany Hamilton</strong>: A Journey of Strength and Courage
+
+Bethany Hamilton was born on February 8, 1990, in Hawaii, surrounded by the ocean that would shape her life. From an early age, she was drawn to the waves, and by the time she was a teenager, Bethany had already made a name for herself in the world of competitive surfing. Her natural talent, dedication, and passion for the sport were undeniable. However, her life took a dramatic turn on October 31, 2003, when she was just 13 years old.
+
+That morning, Bethany went for a surf with friends at Tunnels Beach on Kauai’s North Shore. It was an ordinary, sunny day until a 14-foot tiger shark attacked her, biting off her left arm. Despite the life-threatening injury, Bethany’s quick thinking and calm attitude saved her life. Her friends helped her paddle back to shore, and she was rushed to the hospital, where she lost over 60% of her blood but miraculously survived.
+
+Though the attack was a devastating blow, Bethany’s determination to return to the sport she loved never wavered. Just one month after the shark attack, she was back in the water, relearning how to balance and surf with only one arm. Her story of resilience and courage inspired people around the world.
+
+In 2004, Bethany competed in her first major competition since the attack, finishing fifth in the NSSA National Championships. This marked the beginning of her triumphant return to competitive surfing. She continued to push her limits, winning national titles and competing against some of the best surfers in the world.
+
+Bethany’s story was captured in the 2011 movie Soul Surfer, based on her autobiography. The film brought her journey of survival, faith, and perseverance to an even wider audience. Throughout it all, Bethany remained grounded, using her platform to inspire others and advocate for positive change.
+
+Today, Bethany Hamilton is not only a world-class surfer but also a motivational speaker, author, and advocate for overcoming challenges. She continues to surf professionally, balancing her career with her role as a wife and mother. Bethany’s story is a testament to the power of perseverance and the strength of the human spirit.
+
+
+      </p>
+    </div>
+
+   <div class="carousel-container">
+  <div class="carousel">
+    <h3>Bethany Hamilton's Gallery</h3>
+    <div class="carousel-track-container">
+      <ul class="carousel-track">
+        <li class="carousel-slide">
+          <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/Bethany-Hamilton-GettyImages-1206501863--2000-f3d7855a58ff438aa4a0665574c4ab15.jpg?v=1729019519895" alt="Bethany Hamilton 1" />
+        </li>
+        <li class="carousel-slide">
+          <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/WhatsApp%20Image%202024-10-15%20at%2021.07.37_9199dc24.jpg?v=1729016176906" alt="Bethany Hamilton 2" />
+        </li>
+        <li class="carousel-slide">
+          <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/_noa6645_wide-28f5cb2cb33668421da2a79d1e9cdc66ffbb3e77.jpg?v=1729019423688" alt="Bethany Hamilton 3" />
+        </li>
+        <li class="carousel-slide">
+          <img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/Sharkbanz_Bethany_Hamilton_BH_Shark_Deterrent_Ocean_Safety_Beach_Surf-02-768x512.jpg?v=1729019425621" alt="Bethany Hamilton 4" />
+        </li>
+      </ul>
+    </div>
+    <button class="carousel-btn left-btn">◀</button>
+    <button class="carousel-btn right-btn">▶</button>
+  </div>
+</div>
+
+
+    <div class="back-button">
+      <a href="index.html">Back</a>
+    </div>
+  </div>
+
+  <script>
+    const track = document.querySelector(".carousel-track");
+    const slides = Array.from(track.children);
+    const leftButton = document.querySelector(".left-btn");
+    const rightButton = document.querySelector(".right-btn");
+
+    let slideIndex = 0;
+
+    rightButton.addEventListener("click", () => {
+      slideIndex = (slideIndex + 1) % slides.length;
+      updateCarousel();
+    });
+
+    leftButton.addEventListener("click", () => {
+      slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+      updateCarousel();
+    });
+
+    function updateCarousel() {
+      const slideWidth = slides[0].getBoundingClientRect().width;
+      track.style.transform = `translateX(-${slideWidth * slideIndex}px)`;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Hawking Biography</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* General Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #e6f2ff;
+      color: #333;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      overflow: hidden;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cover-container {
+      position: relative;
+      width: 100%;
+      height: 300px;
+    }
+
+    .cover-container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(12).jpeg?v=1729019169521') no-repeat center;
+      background-size: cover;
+      filter: blur(15px);
+      z-index: 1;
+    }
+
+    .image-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 70px auto;
+      z-index: 2;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #6dbaff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      text-align: center;
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #3498db;
+      margin: 10px 0 20px;
+    }
+
+    .biography {
+      padding: 30px;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .carousel-container {
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .carousel {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .carousel h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      color: #005f73;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .carousel-track-container {
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .carousel-slide {
+      min-width: 300px;
+      margin: 0 8px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background-color 0.3s;
+    }
+
+    .carousel-btn:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .left-btn {
+      left: 10px;
+    }
+
+    .right-btn {
+      right: 10px;
+    }
+
+    .back-button {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .back-button a {
+      font-family: 'Dancing Script', cursive;
+      text-decoration: none;
+      color: #2980b9;
+      
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+   
+    }
+
+    .back-button a:hover {
+      color: #ffb703;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-slide {
+        min-width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="cover-container">
+      <div class="image-container">
+        <img
+          src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(11).jpeg?v=1729019168360"
+          alt="Stephen Hawking"
+        />
+      </div>
+    </div>
+
+    <h1 class="name">Thomas Edison</h1>
+
+    <div class="biography">
+     <p>
+  <strong>Thomas Edison</strong> (1847–1931) was an American inventor and businessman who is best known for his contributions to the development of electric power generation and the electric light bulb. Over his lifetime, he held over 1,000 patents, making him one of the most prolific inventors in history. Edison's innovations transformed industries and laid the groundwork for modern electricity usage.
+</p>
+<p>
+  Among his most notable inventions are the phonograph, the motion picture camera, and improvements to the telegraph. Edison's creation of the first industrial research laboratory in Menlo Park, New Jersey, revolutionized the way inventions were developed and showcased the importance of teamwork in innovation. His legacy as a pioneer in technology and his relentless pursuit of progress continue to inspire inventors and entrepreneurs around the world.
+</p>
+
+
+    <div class="carousel-container">
+      <div class="carousel">
+        <h3>Thomas Edison's Gallery</h3>
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(10).jpeg?v=1729016655536" alt="Tesla 1" /></li>
+          <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/635c31af2f760.webp?v=1729016658231" alt="Tesla 2" /></li>
+           <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/download%20(11).jpeg?v=1729019168360" alt="Tesla 2" /></li>
+          <li class="carousel-slide"><img src="https://cdn.glitch.global/b9bbccc0-2c9b-4221-a722-14f0e9713851/images%20(12).jpeg?v=1729019169521" alt="Tesla 2" /></li>
+          </ul>
+        </div>
+        <button class="carousel-btn left-btn">◀</button>
+        <button class="carousel-btn right-btn">▶</button>
+      </div>
+    </div>
+
+    <div class="back-button">
+      <a href="index.html">Back</a>
+    </div>
+  </div>
+
+  <script>
+    const track = document.querySelector(".carousel-track");
+    const slides = Array.from(track.children);
+    const leftButton = document.querySelector(".left-btn");
+    const rightButton = document.querySelector(".right-btn");
+
+    let slideIndex = 0;
+
+    rightButton.addEventListener("click", () => {
+      slideIndex = (slideIndex + 1) % slides.length;
+      updateCarousel();
+    });
+
+    leftButton.addEventListener("click", () => {
+      slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+      updateCarousel();
+    });
+
+    function updateCarousel() {
+      const slideWidth = slides[0].getBoundingClientRect().width;
+      track.style.transform = `translateX(-${slideWidth * slideIndex}px)`;
+    }
+  </script>
+</body>
+</html>
